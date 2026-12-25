@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Teaching design workbench",
+    "description": "Brings the teacher lesson-design platform into DeepSeek Harness. Upload PDF/Word textbooks, parse chapters locally (including scanned-PDF OCR), browse textbook pages, generate three lesson designs, choose one, and export Word. Requires the local FastAPI backend; the plugin can start it from teacher-design-platform/backend when available."
+  }
+}

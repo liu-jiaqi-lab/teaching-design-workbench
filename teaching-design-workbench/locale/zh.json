@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "教学设计工作台",
+    "description": "把教师教学设计平台搬进 DeepSeek Harness。上传 PDF/Word 教材，本地解析章节（含扫描版 PDF 的 OCR）、按章节浏览教材页面、生成 3 套教学设计并选定一份、导出 Word。依赖本地 FastAPI 后端；插件可在 teacher-design-platform/backend 存在时自动启动它。"
+  }
+}

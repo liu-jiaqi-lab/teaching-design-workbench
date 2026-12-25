@@ -1,0 +1,48 @@
+{
+  "name": "@local/dsh-teaching-design-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "description": "把教师教学设计平台搬进 DeepSeek Harness：教材上传解析、章节浏览、三套教学设计和 Word 导出。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./dist/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "dist/client.js",
+    "src",
+    "tsconfig.json",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "icon": "./icon.svg",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "teaching",
+    "lesson-plan",
+    "teacher"
+  ],
+  "license": "MIT"
+}

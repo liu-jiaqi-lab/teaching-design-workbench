@@ -1,0 +1,7 @@
+# 教学设计工作台：Host 半片代理本地 FastAPI，并在需要时启动它；浏览器半片渲染完整工作台。
+- insert:
+    - id: teaching-design-workbench
+      name: '@local/dsh-teaching-design-workbench'
+      config:
+        backendUrl: http://127.0.0.1:8000
+        autoStart: true
